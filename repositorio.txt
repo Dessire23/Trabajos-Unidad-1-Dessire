@@ -1,0 +1,7 @@
+echo "# Trabajos-Unidad-1-Dessire" >> README.md
+git init
+git add .
+gitcommit -m "primer commit"
+git branch -M main
+git remote add origin httpd://github.com/Dessire23/Trabajos-Unidad-1-Dessire.git
+ git push -u origin main
